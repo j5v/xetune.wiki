@@ -1,1 +1,1 @@
-Here we'll collate research and reference materials.
+Here we'll collate research and reference materials, and provide some examples of how you might use XeTune.
